@@ -1,0 +1,17 @@
+id,brand,review,vader_score,textblob_score,ml_score,ml_label,genai_score,genai_label,label_disagree,is_outlier
+1,Rubbermaid,These containers are absolutely fantastic! They seal perfectly and keep food fresh for days. I love them.,0.9421,0.575,0.7586,Positive,0.9,Positive,False,True
+2,Rubbermaid,Decent quality but the lids crack after a few months of use. Not the best value for money.,-0.7967,0.3222,-0.2372,Negative,-0.3,Negative,False,True
+3,Rubbermaid,"Great for meal prep. Sturdy, stackable, and dishwasher safe. Highly recommend.",0.8687,0.4867,0.6777,Positive,0.85,Positive,False,True
+4,Rubbermaid,"Oh sure, because what I really needed was a lid that pops open every time I open the fridge. Just brilliant.",0.7269,0.32,0.5234,Positive,-0.7,Negative,True,True
+5,Rubbermaid,It's okay. Nothing special but it does the job I suppose.,-0.0462,0.4286,0.1912,Positive,0.05,Positive,False,True
+6,Rubbermaid,Horrible. Cracked on first use and customer service was useless.,-0.743,-0.4167,-0.5798,Negative,-0.9,Negative,False,False
+7,Rubbermaid,Solid containers. My family has used Rubbermaid for years and they never disappoint.,0.4325,0.0,0.2162,Positive,0.75,Positive,False,True
+8,Rubbermaid,The lids are a bit hard to open but otherwise they work well. Mixed feelings.,0.3506,-0.0972,0.1267,Positive,0.2,Positive,False,True
+9,Windex,Windex is the gold standard for glass cleaning. Streak-free every single time. Love it.,0.6369,0.1429,0.3899,Positive,0.92,Positive,False,True
+10,Windex,Left horrible streaks on my windows. Very disappointed.,-0.7841,-0.6583,-0.7212,Negative,-0.8,Negative,False,False
+11,Windex,Works fine on mirrors. Nothing revolutionary but reliable.,0.1027,0.4167,0.2597,Positive,0.3,Positive,False,False
+12,Windex,"Yeah, because smelling like ammonia all morning is exactly what I wanted. Great product.",0.8316,0.525,0.6783,Positive,-0.6,Negative,True,True
+13,Windex,Cleaned my glass table perfectly. Super easy to use and dries fast.,0.9001,0.3222,0.6112,Positive,0.88,Positive,False,True
+14,Windex,Not bad but I have used better glass cleaners for the same price.,0.698,0.2833,0.4906,Positive,-0.1,Negative,True,True
+15,Windex,I am obsessed with how clean my windows look now! Best cleaner I have ever used.,0.8016,0.3194,0.5605,Positive,0.95,Positive,False,True
+16,Windex,The spray nozzle broke after two uses. The cleaner itself is fine but the bottle is terrible.,-0.6486,-0.2917,-0.4702,Negative,-0.4,Negative,False,True
